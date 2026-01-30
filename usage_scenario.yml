@@ -1,0 +1,16 @@
+version: 1
+name: Bubble Sort Algorithm Benchmark
+author: Your Name
+description: Measuring carbon footprint of bubble sort algorithm
+
+flow:
+  - name: Sort Phase
+    container: benchmark-container
+    commands:
+      - type: console
+        command: python /tmp/repo/benchmark.py
+
+services:
+  benchmark-container:
+    type: container
+    image: python:3.11-slim
